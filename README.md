@@ -52,15 +52,17 @@ Full-stack ledger for a housing society: collectors log payments, admins approve
 </td>
 <td width="50%" valign="top">
 
-### [AI Code Reviewer](https://github.com/Gravity459/AI-Code-Reviewer)
-Streamlit app that streams a structured Gemini code review (readability, structure, maintainability, correctness, security) for 10 languages.
+### [Portfolio](https://talha-rana.vercel.app)
+My site, with a case study for every project: architecture diagrams and the stack behind it.<br/>
+**Next.js 16 + React 19 + TypeScript + Tailwind, live on Vercel.**
 
-### [Portfolio](https://github.com/Gravity459/Porfolio)
-My site, with case studies for every project: [talha-rana.vercel.app](https://talha-rana.vercel.app)
+<a href="https://talha-rana.vercel.app"><img src="portfolio-home-dark.png" alt="Portfolio home page" width="100%"></a>
 
 </td>
 </tr>
 </table>
+
+**More:** [AI Code Reviewer](https://github.com/Gravity459/AI-Code-Reviewer), a Streamlit app that streams a structured Gemini code review for 10 languages.
 
 ---
 
